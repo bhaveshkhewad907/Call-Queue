@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Call Queue</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Support Call Queue</h1>
+
+      <!-- ADD CALL -->
+      <form id="callForm">
+        <input type="text" id="callerName" placeholder="Caller name" />
+
+        <select id="issueType">
+          <option value="">Issue type</option>
+          <option value="Billing">Billing</option>
+          <option value="Technical">Technical</option>
+          <option value="General">General</option>
+        </select>
+
+        <select id="priority">
+          <option value="">Priority</option>
+          <option value="High">High</option>
+          <option value="Medium">Medium</option>
+          <option value="Low">Low</option>
+        </select>
+
+        <button type="submit">Add Call</button>
+      </form>
+
+      <!-- SEARCH -->
+      <input
+        type="text"
+        id="search"
+        placeholder="Search calls..."
+        autocomplete="off"
+      />
+
+      <!-- FILTER -->
+      <div class="filters">
+        <button data-filter="All">All</button>
+        <button data-filter="High">High</button>
+        <button data-filter="Medium">Medium</button>
+        <button data-filter="Low">Low</button>
+      </div>
+
+      <!-- QUEUE INFO -->
+      <p class="queue-info">Calls in queue: <span id="queueCount">0</span></p>
+
+      <!-- CALL LIST -->
+      <section id="callList"></section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
